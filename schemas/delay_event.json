@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DelayEvent",
+  "type": "object",
+  "required": ["event_id", "train_number", "station_code", "date", "delay_minutes"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "train_number": {"type": "string"},
+    "station_code": {"type": "string"},
+    "date": {"type": "string", "format": "date"},
+    "scheduled_arrival": {"type": "string"},
+    "actual_arrival": {"type": "string"},
+    "delay_minutes": {"type": "integer"},
+    "primary_cause": {"type": "string", "enum": ["Signal_Failure", "Track_Failure", "OHE_Failure", "Loco_Failure", "Crew_Issue", "Flood", "Fog", "Collision", "Congestion", "Platform_Unavailable", "Level_Crossing", "Other"]},
+    "responsible_department": {"type": "string", "enum": ["S&T", "Civil", "Electrical", "Loco", "Traffic", "Commercial", "RPF", "External"]},
+    "is_knock_on_delay": {"type": "boolean"},
+    "preceding_delayed_train": {"type": ["string", "null"]}
+  }
+}

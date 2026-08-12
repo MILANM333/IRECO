@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COA 2.0 -- Indian Railways Autonomous Section Controller Terminal (NDLS-CNB Corridor)</title>
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="style.css?v=14">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #f8fafc; color: #000000;">
+
+  <!-- Top Navigation / COA Officer Header Bar -->
+  <header class="app-header" style="border-bottom: 2px solid #2563eb; background: #ffffff; box-shadow: 0 px 6px -1px rgba(0,0,0,0.05);">
+    <div class="brand">
+      <div class="logo-icon" style="background: linear-gradient(135deg, #2563eb, #1ded8); width: 2px; height: 2px; display: flex; align-items: center; justify-content: center; border-radius: 8px; font-size: 1.4rem; color: #fff;"></div>
+      <div class="brand-text">
+        <h1 style="letter-spacing: 0.5px; color: #000000;">CONTROL OFFICE APPLICATION <span style="color: #2563eb;">COA 2.0 -- AUTONOMOUS BRAIN</span></h1>
+        <p style="color: #000000; font-size: 0.82rem;">Indian Railways Section Controller (SCOR) Dispatching Terminal -- Delhi & Prayagraj Divisions (0 km)</p>
+      </div>
+    </div>
+
+    <!-- COA Officer Control & Division Switcher Deck -->
+    <div class="playback-controls" style="gap: 12px; align-items: stretch; display: flex;">
+      <div class="div-selector" style="display: flex; flex-direction: column;">
+        <span style="font-size: 0.72rem; color: #000000; text-transform: uppercase; font-weight: 700;">Active Railway Division</span>
+        <select id="div-select" style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); color: #0284c7; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-weight: 700; font-size: 0.88rem; cursor: pointer;">
+          <option value="ALL">ALL DIVISIONS (NR Delhi - NCR Prayagraj)</option>
+          <option value="DLI">Delhi Division (NR: NDLS, GZB)</option>
+          <option value="PRYJ">Prayagraj Division (NCR: ALJN, TDL, ETW, CNB)</option>
+        </select>
+      </div>
+
+      <div class="officer-badge" style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #bfdbfe; padding: 6px 12px; border-radius: 6px;">
+        <span style="display: block; font-size: 0.7rem; color: #000000; font-weight: 700;">SECTION CONTROLLER</span>
+        <strong style="color: #000000; font-size: 0.88rem;">SCOR Officer #4082 (On Duty)</strong>
+      </div>
+
+      <button id="btn-play" class="btn btn-primary" style="flex: 1; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #059669, #10b981); color: #fff; font-weight: 700; border: none; padding: 0 14px; border-radius: 6px; cursor: pointer;">
+         Run Section
+      </button>
+      <button id="btn-pause" class="btn btn-secondary" style="flex: 1; display: flex; align-items: center; justify-content: center; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); color: #000000; font-weight: 700; border: 1px solid #cbd5e1; padding: 0 14px; border-radius: 6px; cursor: pointer;">
+         Pause
+      </button>
+      <button id="btn-reset" class="btn btn-danger" style="flex: 1; display: flex; align-items: center; justify-content: center; background: #fef2f2; color: #dc2626; font-weight: 700; border: 1px solid #fca5a5; padding: 0 14px; border-radius: 6px; cursor: pointer;">
+         Reset
+      </button>
+
+      <div class="speed-control" style="flex: 1; display: flex; align-items: center; gap: 6px; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 4px 10px; border-radius: 6px; border: 1px solid #e2e8f0;">
+        <label for="speed-slider" style="font-size: 0.78rem; color: #000000; font-weight: 700;">Speed: <span id="speed-val" style="color: #0284c7; font-family: 'JetBrains Mono', monospace;">60x</span></label>
+        <input type="range" id="speed-slider" min="1" max="300" value="60" step="5" style="width: 80px; cursor: pointer;">
+      </div>
+
+      <button id="btn-open-logs" class="btn btn-secondary" style="flex: 1; justify-content: center; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); color: #0284c7; border: 1px solid #bae6fd; font-weight: 700; padding: 0 14px; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 6px;" onclick="toggleLogsDrawer()">
+         View Full Comms & Dispatch Logs
+      </button>
+    </div>
+
+    <!-- Live Clock & Status -->
+    <div class="header-status">
+      <div class="clock-display" style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; padding: 4px 12px; border-radius: 6px;">
+        <span class="clock-label" style="font-size: 0.68rem; color: #0284c7;">LIVE SECTION CLOCK</span>
+        <span id="sim-clock" style="font-size: 1.25rem; font-weight: 800; color: #0284c7; font-family: 'JetBrains Mono', monospace;">05:50:00 AM</span>
+      </div>
+      <div class="disruption-badge" id="active-disruption-badge" style="font-size: 0.8rem; padding: 4px 10px; border-radius: 20px;">
+         Section Operating Normally
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Grid Layout -->
+  <main class="dashboard-grid">
+
+    <!-- ACTIVE OFFICER ROSTER & CROSS-DIVISION PRESENCE BAR -->
+    <section class="card roster-card" style="grid-column: 1 / -1; padding: 12px 18px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 1.1rem;"></span>
+          <strong style="color: #000000; font-size: 0.92rem;">ACTIVE SECTION CONTROLLER ROSTER (Live Network):</strong>
+        </div>
+        <div id="officers-roster-list" style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <span class="officer-pill" style="background: #ecfdf5; border: 1px solid #a7f3d0; color: #047857; font-size: 0.78rem; padding: 3px 10px; border-radius: 20px; font-weight: 700;">
+             SCOR-DLI-01 (Delhi Div NR)
+          </span>
+          <span class="officer-pill" style="background: #ecfdf5; border: 1px solid #a7f3d0; color: #047857; font-size: 0.78rem; padding: 3px 10px; border-radius: 20px; font-weight: 700;">
+             SCOR-PRYJ-02 (Prayagraj Div NCR)
+          </span>
+          <span class="officer-pill" style="background: #ecfdf5; border: 1px solid #a7f3d0; color: #047857; font-size: 0.78rem; padding: 3px 10px; border-radius: 20px; font-weight: 700;">
+             SCOR-AGRA-01 (Agra Div Interchange)
+          </span>
+          <span class="officer-pill" style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #bae6fd; color: #0369a1; font-size: 0.78rem; padding: 3px 10px; border-radius: 20px; font-weight: 700;">
+             TPC-CENTRAL (Power Desk)
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corridor Structure & Division Info -->
+    <section class="card info-bar-card" style="grid-column: 1 / -1; padding: 12px 18px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div>
+          <strong style="color: #0284c7;"> Corridor:</strong> <span style="color: #000000; font-weight: 600;">NDLS - CNB (440 km Trunk Line)</span> | 
+          <strong style="color: #0284c7;"> Divisions (2):</strong> <span style="color: #000000; font-weight: 600;">Delhi Div (NR: NDLS, GZB) - Prayagraj Div (NCR: ALJN, TDL, ETW, CNB)</span>
+        </div>
+        <div>
+          <strong style="color: #0284c7;"> Integrated Systems:</strong> <span style="color: #000000; font-size: 0.88rem; font-weight: 600;">FOIS (Freight), ICMS (Passenger Rakes), CMS (10h Crew Rule), RTIS (ISRO GPS)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Panel: Real Interactive Geographic Map (Leaflet.js + Light Voyager Tracks) -->
+    <section class="card track-card">
+      <div class="card-header">
+        <h2 style="color: #000000;"> Real-World Geographic Railway Corridor Map (440 km Curved Tracks)</h2>
+        <div class="legend">
+          <span class="legend-item"><span class="dot dot-vb"></span> Vande Bharat (W=12)</span>
+          <span class="legend-item"><span class="dot dot-raj"></span> Rajdhani/Tejas (W=10)</span>
+          <span class="legend-item"><span class="dot dot-sht"></span> Shatabdi/Duronto (W=8)</span>
+          <span class="legend-item"><span class="dot dot-sf"></span> Superfast/Express (W=5)</span>
+          <span class="legend-item"><span class="dot dot-fg"></span> Freight/Goods (W=1)</span>
+        </div>
+      </div>
+
+      <div id="geo-map" style="width: 100%; height: 340px; border-radius: 8px; border: 1px solid #e2e8f0;"></div>
+    </section>
+
+    <!-- Bottom Left: Autonomous COA Brain & Disruption Control Panel -->
+    <div class="left-column">
+
+      <!-- AUTONOMOUS COA BRAIN -- SECTION CONTROL CO-PILOT CARD -->
+      <section class="card brain-card" style="border: 1px solid #cbd5e1; background: #ffffff;">
+        <div class="card-header" style="border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 12px;">
+          <h2 style="color: #2563eb; display: flex; align-items: center; gap: 8px;">
+            <span></span> AUTONOMOUS COA BRAIN -- SECTION CONTROL CO-PILOT
+          </h2>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span id="decision-timer-badge" class="badge" style="background: #fef2f2; color: #dc2626; border: 1px solid #fca5a5; font-weight: 700;">
+               DECISION WINDOW: <span id="countdown-clock">5s</span>
+            </span>
+          </div>
+        </div>
+
+        <div id="brain-recommendation-box" class="rec-box" style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; border-radius: 8px; padding: 1px; margin-bottom: 12px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <span class="rec-type-tag" style="background: #dbeafe; color: #1e0af; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: px; text-transform: uppercase;" id="rec-type">OVERTAKE PRECEDENCE</span>
+            <span style="color: #059669; font-size: 0.85rem; font-weight: 700;" id="rec-savings"> Net Savings: 2 min delay</span>
+          </div>
+
+          <div style="font-size: 1.05rem; font-weight: 800; color: #000000; margin-bottom: 6px;" id="rec-action-title">
+            RECOMMENDATION: Hold Train #15558 (Amrit Bharat) at ALJN Loop Line 2 for 11 mins
+          </div>
+
+          <div style="font-size: 0.88rem; color: #000000; line-height: 1.45; margin-bottom: 10px; font-weight: 500;" id="rec-rationale">
+            Rationale: Precedence yield for trailing Vande Bharat #2236 (priority 12 vs 5). Yielding lower priority train saves 52 passenger-hours while preventing signal-check cascade at Aligarh.
+          </div>
+
+          <div style="font-size: 0.88rem; color: #000000; line-height: 1.45; margin-bottom: 10px; font-weight: 500;" id="rec-rationale">
+            Rationale: Precedence yield for trailing Vande Bharat #2236 (priority 12 vs 5). Yielding lower priority train saves 52 passenger-hours while preventing signal-check cascade at Aligarh.
+          </div>
+
+          <div style="display: flex; gap: 8px; font-size: 0.78rem; color: #2563eb; font-family: 'JetBrains Mono', monospace; font-weight: 700;" id="rec-rule-tag">
+            Standard G&SR Rule .08 & Precedence Matrix
+          </div>
+
+          <div style="margin-top: 12px; display: flex; justify-content: flex-end;">
+            <button class="btn btn-primary" onclick="if(currentState && currentState.ai_recommendations.length > 0) openUrgentModal(currentState.ai_recommendations[0]);" style="width: 100%; padding: 8px; border-radius: 6px;">
+              Review & Override Action
+            </button>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 10px;">
+          <button id="btn-approve-rec" class="btn" style="flex: 1; background: linear-gradient(135deg, #059669, #10b981); color: #fff; font-weight: 700; border: none; padding: 10px; border-radius: 6px; cursor: pointer;" onclick="approveRecommendation()">
+             APPROVE & DISPATCH (1-Click)
+          </button>
+          <button id="btn-override-rec" class="btn" style="flex: 1; background: #fef2f2; color: #dc2626; border: 1px solid #fca5a5; font-weight: 700; padding: 10px; border-radius: 6px; cursor: pointer;" onclick="openOverrideModal()">
+             REJECT & CUSTOM OVERRIDE
+          </button>
+        </div>
+      </section>
+
+      <!-- MULTI-SYSTEM CASCADE PROPAGATION & HANDSHAKE INSPECTOR CARD -->
+      <section class="card cascade-card" style="border: 1px solid #e2e8f0; background: #ffffff;">
+        <div class="card-header" style="border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 12px;">
+          <h2 style="color: #0284c7; display: flex; align-items: center; gap: 8px;">
+            <span></span> CROSS-DIVISIONAL CASCADE PROPAGATION & MULTI-SYSTEM SYNC
+          </h2>
+          <span class="badge" style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); color: #0284c7; border: 1px solid #bae6fd;">
+            Live Real-Time Event Bus
+          </span>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px;" id="cascade-sync-list">
+          <div style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-left: px solid #0284c7; padding: 8px 12px; border-radius: px; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+            <strong style="color: #000000; font-size: 0.85rem; display: block; margin-bottom: 2px;"> Inter-Divisional Handshake (GZB Boundary):</strong>
+            <span style="color: #000000; font-size: 0.8rem; font-weight: 500;" id="cascade-handshake-text">Delhi Div (NR) -> Prayagraj Div (NCR): Automated Handshake alert emitted for Train #15558 (+22m delay entry).</span>
+          </div>
+
+          <div style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-left: px solid #d97706; padding: 8px 12px; border-radius: px; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+            <strong style="color: #d97706; font-size: 0.85rem; display: block; margin-bottom: 2px;"> FOIS Freight Operations Sync:</strong>
+            <span style="color: #000000; font-size: 0.8rem; font-weight: 500;" id="cascade-fois-text">BOXN Rake #58210 Kanpur Yard arrival re-estimated (+22m). Siding Track  auto-reserved.</span>
+          </div>
+
+          <div style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-left: px solid #db2777; padding: 8px 12px; border-radius: px; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+            <strong style="color: #db2777; font-size: 0.85rem; display: block; margin-bottom: 2px;"> ICMS Coaching Rake Turnaround Sync:</strong>
+            <span style="color: #000000; font-size: 0.8rem; font-weight: 500;" id="cascade-icms-text">Kanpur Central (CNB) Platform 2 assignment holding. Turnaround rake for Train #1200 queued.</span>
+          </div>
+
+          <div style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-left: px solid #dc2626; padding: 8px 12px; border-radius: px; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+            <strong style="color: #dc2626; font-size: 0.85rem; display: block; margin-bottom: 2px;"> CMS Crew Hours (HOER 10h Limit):</strong>
+            <span style="color: #000000; font-size: 0.8rem; font-weight: 500;" id="cascade-cms-text">Loco Pilot #8821 projected 10h duty breach at 11:30 AM at Tundla (TDL). Relief driver requested.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- LIVE SECTION BLOCK & TELEMETRY ALERTS MONITOR -->
+      <section class="card disruption-card" style="border: 1px solid #e2e8f0; background: #ffffff;">
+        <div class="card-header" style="border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 12px;">
+          <h2 style="color: #d97706; display: flex; align-items: center; gap: 8px;">
+            <span></span> LIVE SECTION BLOCK & TELEMETRY ALERTS MONITOR
+          </h2>
+          <span class="badge" style="background: #fef3c7; color: #d97706; border: 1px solid #fde68a;">
+            Sensors & Track Telemetry Active
+          </span>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 8px;" id="telemetry-alerts-list">
+          <div style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 8px 12px; border-radius: 6px; border: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: stretch; display: flex;">
+            <div>
+              <strong style="color: #000000; font-size: 0.85rem; display: block;"> Section Automatic Block Signaling:</strong>
+              <small style="color: #000000;">Normal 3-minute automatic signal headways across NDLS-CNB.</small>
+            </div>
+            <span style="background: #ecfdf5; color: #047857; font-size: 0.72rem; padding: 2px 8px; border-radius: px; font-weight: 700;">NORMAL</span>
+          </div>
+
+          <div style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 8px 12px; border-radius: 6px; border: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: stretch; display: flex;">
+            <div>
+              <strong style="color: #000000; font-size: 0.85rem; display: block;"> 25kV Traction OHE Power Catenary:</strong>
+              <small style="color: #000000;">Delhi & Prayagraj sub-stations energized at 25. kV.</small>
+            </div>
+            <span style="background: #ecfdf5; color: #047857; font-size: 0.72rem; padding: 2px 8px; border-radius: px; font-weight: 700;">ENERGIZED</span>
+          </div>
+
+          <div style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 8px 12px; border-radius: 6px; border: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: stretch; display: flex;">
+            <div>
+              <strong style="color: #000000; font-size: 0.85rem; display: block;"> ISRO RTIS Satellite GPS Feed:</strong>
+              <small style="color: #000000;">8 active locomotive NavIC pulses updating every 30 seconds.</small>
+            </div>
+            <span style="background: #e0f2fe; color: #0369a1; font-size: 0.72rem; padding: 2px 8px; border-radius: px; font-weight: 700;">SYNCHRONIZED</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTER-OFFICER DISPATCH BROADCAST FEED -->
+      <section class="card comms-card" style="border: 1px solid #e2e8f0;">
+        <div class="card-header">
+          <h2 style="color: #2563eb; display: flex; align-items: center; gap: 8px;">
+            <span></span> INTER-OFFICER DISPATCH BROADCAST FEED
+          </h2>
+          <span class="badge" style="background: #dbeafe; color: #1e0af; border: 1px solid #bfdbfe;">All Officers Network Sync</span>
+        </div>
+
+        <div id="officer-broadcast-feed" style="max-height: 180px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 8px; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-radius: 6px; border: 1px solid #e2e8f0;">
+          <div style="font-size: 0.8rem; color: #000000; background: #ffffff; padding: 8px 10px; border-radius: px; border-left: px solid #2563eb; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+            <strong style="color: #1e0af; display: block;">[BROADCAST -> SCOR DLI, SCOR PRYJ, SCOR AGRA, TPC, DOM]</strong>
+            <span>[05:50 AM] COA 2.0 Brain initialized across 2 Railway Divisions. Active Officers on duty: 5.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- LIVE STATION MASTER CONTROL TERMINAL & RADIO COMMS LOG -->
+      <section class="card comms-card">
+        <div class="card-header">
+          <h2 style="color: #000000;"> Station Master Control Terminal & Radio Comms Log</h2>
+          <span class="badge" style="background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd;">VHF Control Channel Live</span>
+        </div>
+        <div id="comms-terminal" class="comms-terminal-body">
+          <div class="comms-msg sys-msg">
+            <span class="time">[05:50]</span>
+            <strong class="tag tag-sys">[SYS]</strong>
+            <span class="txt">COA 2.0 Station Master Control Terminal online. Listening on Section Control Channel...</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Bottom Right: COA Master Plotter & Scoreboard -->
+    <div class="right-column">
+
+      <!-- Live Train Flight Log / Inspector -->
+      <section class="card inspector-card" style="background: #ffffff !important; border: 1px solid #cbd5e1 !important; border-radius: 12px !important; box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important; color: #000000 !important;">
+        <div class="card-header">
+          <h2 style="color: #000000;"> Active Train Flight Inspector & G&SR Forms</h2>
+          <span id="inspect-train-id" class="badge" style="background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); color: #000000; border: 1px solid #cbd5e1;">Click any train marker on map</span>
+        </div>
+        <div id="inspector-body" class="inspector-content">
+          <p class="placeholder-text">Select a train marker on the real geographic map above to inspect its live G&SR status, statutory authority forms, speed limits, and driver reason logs.</p>
+        </div>
+      </section>
+
+      <!-- Live Scoreboard -->
+      <section class="card metrics-card" style="background: #ffffff !important; border: 1px solid #cbd5e1 !important; border-radius: 12px !important; box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important; color: #000000 !important;">
+        <div class="card-header">
+          <h2 style="color: #000000;"> Live Section Operations Metrics & Delay Ledger</h2>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <span class="m-val" id="m-pass-delay">0.0</span>
+            <span class="m-lbl">Passenger Delay (min)</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-val" id="m-fg-detention">0.0</span>
+            <span class="m-lbl">Freight Detention (min)</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-val" id="m-overtakes">0</span>
+            <span class="m-lbl">Siding Overtakes</span>
+          </div>
+          <div class="metric-box">
+            <span class="m-val" id="m-finished">0 / 8</span>
+            <span class="m-lbl">Trains Finished</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Time-Distance Control Chart (COA Master Plotter) -->
+      <section class="card chart-card" style="background: #ffffff !important; border: 1px solid #cbd5e1 !important; border-radius: 12px !important; box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important; color: #000000 !important;">
+        <div class="card-header">
+          <h2 style="color: #000000;"> COA Master Plotter -- Digital Time-Distance Control Chart</h2>
+          <span class="sub-text">Distance (0-440km) vs Time (0-2h)</span>
+        </div>
+        <div class="canvas-container">
+          <canvas id="chart-canvas" width="650" height="300"></canvas>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- OFFICER OVERRIDE & NEGOTIATION MODAL -->
+  <div id="override-modal" class="modal-overlay" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.4); backdrop-filter: blur(4px); z-index: 9999; justify-content: center; align-items: stretch;">
+    <div class="modal-card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; width: 90%; max-width: 580px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 12px; margin-bottom: 16px;">
+        <h3 style="color: #000000; margin: 0; display: flex; align-items: center; gap: 8px;">
+          <span></span> Section Controller (SCOR) Custom Override & Negotiation
+        </h3>
+        <button onclick="closeOverrideModal()" style="background: none; border: none; color: #000000; font-size: 1.4rem; cursor: pointer;">✕</button>
+      </div>
+
+      <div style="font-size: 0.88rem; color: #000000; margin-bottom: 16px;">
+        Master Timetable baseline is preserved. Input custom tactical dispatch order for live simulation evaluation.
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px;">
+        <div>
+          <label style="display: block; color: #000000; font-size: 0.82rem; font-weight: 700; margin-bottom: px;">Target Train</label>
+          <input type="text" id="override-train-id" value="15558" style="width: 100%; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; color: #000000; padding: 8px 12px; border-radius: 6px; font-weight: 600;">
+        </div>
+
+        <div>
+          <label style="display: block; color: #000000; font-size: 0.82rem; font-weight: 700; margin-bottom: px;">Proposed Tactical Action</label>
+          <select id="override-action" style="width: 100%; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; color: #000000; padding: 8px 12px; border-radius: 6px; font-weight: 600;">
+            <option value="PROCEED_MAIN_NO_HOLD">PROCEED_MAIN_NO_HOLD (Do Not Loop / Run Main)</option>
+            <option value="HOLD_AT_DIFFERENT_LOOP">HOLD_AT_DIFFERENT_LOOP (Hold at Somna / Tundla)</option>
+            <option value="SPEED_RESTRICTION_80KMH">SPEED_RESTRICTION_80KMH (Issue 80 km/h Advisory)</option>
+          </select>
+        </div>
+
+        <div>
+          <label style="display: block; color: #000000; font-size: 0.82rem; font-weight: 700; margin-bottom: px;">Operational Location / Station Siding</label>
+          <input type="text" id="override-location" value="Aligarh Junction Main Line 1" style="width: 100%; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; color: #000000; padding: 8px 12px; border-radius: 6px; font-weight: 600;">
+        </div>
+
+        <div>
+          <label style="display: block; color: #000000; font-size: 0.82rem; font-weight: 700; margin-bottom: px;">Officer Operational Rationale (Required for Audit DB)</label>
+          <textarea id="override-reason" rows="2" placeholder="E.g., High-priority power plant coal load / Urgent commercial stop..." style="width: 100%; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; color: #000000; padding: 8px 12px; border-radius: 6px; font-weight: 600;"></textarea>
+        </div>
+      </div>
+
+      <!-- Real-Time Evaluation Result Box -->
+      <div id="eval-result-box" style="display: none; background: #fef2f2; border: 1px solid #fca5a5; border-radius: 6px; padding: 12px; margin-bottom: 16px;">
+        <strong style="color: #dc2626; display: block; margin-bottom: px;" id="eval-status-title"> AI BRAIN WARNING & COUNTER-PROPOSAL #2</strong>
+        <p style="color: #7f1d1d; font-size: 0.85rem; margin: 0 0 8px 0;" id="eval-warning-text">Proceeding on main line will delay trailing Vande Bharat by 14.2 mins, causing 120 passenger-hours lost downstream.</p>
+        <div style="color: #0284c7; font-size: 0.85rem; font-weight: 700;" id="eval-counter-proposal">Counter-Proposal #2: Hold Train #15558 at Somna Station Loop 1 instead.</div>
+      </div>
+
+      <div style="display: flex; gap: 10px; justify-content: flex-end;">
+        <button class="btn" style="background: #2563eb; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700;" onclick="evaluateOverride(false)">
+           Evaluate Proposal
+        </button>
+        <button class="btn" id="btn-insist-override" style="background: linear-gradient(135deg, #dc2626, #ef4444); color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; display: none;" onclick="evaluateOverride(true)">
+           INSIST & OVERRIDE (Store in DB)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULL INTER-OFFICER COMMS & DISPATCH LOGS DRAWER -->
+  <div id="logs-drawer" style="display: none; position: fixed; top: 0; right: 0; bottom: 0; width: 480px; background: #ffffff; border-left: 1px solid #e2e8f0; z-index: 10000; box-shadow: -10px 0 25px rgba(0,0,0,0.1); flex-direction: column;">
+    <div style="padding: 16px 20px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+      <h3 style="color: #0284c7; margin: 0; display: flex; align-items: center; gap: 8px;">
+        <span></span> Master Inter-Officer Comms & Dispatch Logs
+      </h3>
+      <button onclick="toggleLogsDrawer()" style="background: none; border: none; color: #000000; font-size: 1.4rem; cursor: pointer;">✕</button>
+    </div>
+
+    <div style="padding: 12px 20px; background: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-bottom: 1px solid #e2e8f0; font-size: 0.8rem; color: #000000; font-weight: 600;">
+      Complete immutable audit stream of SCOR Controller Orders, Station Master Radio Calls, and Private Numbers (PN).
+    </div>
+
+    <div id="drawer-comms-list" style="flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;">
+      <div style="color: #000000; text-align: center; margin-top: 20px;">Loading complete dispatch log stream...</div>
+    </div>
+  </div>
+
+  <!-- URGENT DECISION DEADLINE POP-UP MODAL -->
+  <div id="urgent-decision-modal" class="modal-overlay" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.4); backdrop-filter: blur(6px); z-index: 10001; justify-content: center; align-items: stretch;">
+    <div class="modal-card" style="background: #ffffff; border: 2px solid #ef4444; border-radius: 12px; padding: 24px; width: 90%; max-width: 600px; box-shadow: 0 20px 25px -5px rgba(239, 68, 68, 0.2);">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #fee2e2; padding-bottom: 12px; margin-bottom: 16px;">
+        <h3 style="color: #dc2626; margin: 0; display: flex; align-items: center; gap: 10px; font-size: 1.15rem;">
+          <span></span> URGENT SECTION DECISION REQUIRED
+        </h3>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="background: #dc2626; color: #fff; font-size: 0.85rem; font-weight: 800; padding: 4px 10px; border-radius: 20px; font-family: 'JetBrains Mono', monospace;" id="popup-timer-ring">
+             15s REMAINING
+          </span>
+          <button onclick="closeUrgentModal()" style="background: none; border: none; color: #dc2626; font-size: 1.4rem; cursor: pointer;">✕</button>
+        </div>
+      </div>
+
+      <div style="font-size: 0.92rem; color: #000000; font-weight: 700; margin-bottom: 8px;" id="popup-action-title">
+        RECOMMENDATION: Hold Train #15558 (Amrit Bharat) at ALJN Loop Line 2 for 11 mins
+      </div>
+
+      <div style="background: #fffbebfb; border-left: 4px solid #f59e0b; padding: 12px; border-radius: 6px; margin-bottom: 16px; font-size: 0.85rem; color: #78350f; line-height: 1.45; font-weight: 500;" id="popup-rationale">
+        Approaching Decision Boundary: Train #22436 (Vande Bharat) is trailing 12.4 km behind at 128 km/h. Decision must be issued before Train #15558 passes Home Signal S-2.
+      </div>
+
+      <div style="display: flex; gap: 10px;">
+        <button class="btn" style="flex: 1; background: linear-gradient(135deg, #059669, #10b981); color: #fff; font-weight: 700; border: none; padding: 12px; border-radius: 6px; cursor: pointer; font-size: 0.92rem;" onclick="approveUrgentPopUp()">
+           APPROVE & DISPATCH ORDER NOW
+        </button>
+        <button class="btn" style="flex: 1; background: #fef2f2; color: #dc2626; border: 1px solid #fca5a5; font-weight: 700; padding: 12px; border-radius: 6px; cursor: pointer;" onclick="closeUrgentModal(); openOverrideModal();">
+           REJECT & CUSTOM OVERRIDE
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js?v=13"></script>
+</body>
+</html>

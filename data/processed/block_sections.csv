@@ -1,0 +1,6 @@
+from_station,to_station,distance_km,track_type,min_headway_min,max_speed_kmh,is_bottleneck
+NDLS,GZB,25.6,double,3,130,False
+GZB,ALJN,130.0,double,3,130,False
+ALJN,TDL,55.0,double,3,130,False
+TDL,ETW,90.00000000000003,single,10,100,True
+ETW,CNB,139.39999999999998,double,3,130,False

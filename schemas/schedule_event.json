@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ScheduleEvent",
+  "type": "object",
+  "required": ["train_number", "priority_rank", "schedule"],
+  "properties": {
+    "train_number": {"type": "string"},
+    "train_name": {"type": "string"},
+    "train_type": {"type": "string", "enum": ["Rajdhani", "Shatabdi", "Duronto", "VandeBharat", "Garib_Rath", "Mail_Express", "Passenger", "MEMU", "DEMU", "Freight"]},
+    "priority_rank": {"type": "integer", "minimum": 1, "maximum": 5},
+    "max_speed_kmh": {"type": "number"},
+    "loco_class": {"type": "string"},
+    "rake_length_coaches": {"type": "integer"},
+    "total_length_meters": {"type": "number"},
+    "schedule": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sequence_number", "station_code"],
+        "properties": {
+          "sequence_number": {"type": "integer"},
+          "station_code": {"type": "string"},
+          "scheduled_arrival": {"type": ["string", "null"]},
+          "scheduled_departure": {"type": ["string", "null"]},
+          "distance_from_origin_km": {"type": "number"},
+          "platform_number": {"type": "integer"}
+        }
+      }
+    }
+  }
+}

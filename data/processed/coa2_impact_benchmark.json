@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-08-12 02:58:27",
+  "baseline_metrics": {
+    "finished_trains": 0,
+    "total_passenger_delay_min": 0.0,
+    "total_freight_detention_min": 0.0,
+    "overtakes_executed": 0,
+    "rulebook_violations": 0,
+    "signal_checks_count": 0
+  },
+  "coa2_ai_metrics": {
+    "finished_trains": 0,
+    "total_passenger_delay_min": 0.0,
+    "total_freight_detention_min": 0.0,
+    "overtakes_executed": 0,
+    "rulebook_violations": 0,
+    "signal_checks_count": 0
+  },
+  "performance_boost": {
+    "delay_saved_min": 0.0,
+    "delay_reduction_pct": 0.0,
+    "stops_eliminated": 0,
+    "energy_saved_kwh": 0.0
+  }
+}

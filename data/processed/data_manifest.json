@@ -1,0 +1,41 @@
+{
+  "dataset_name": "Indian Railways Delhi-Kanpur Corridor 2026 Live Schedule",
+  "last_updated": "2026-08-10",
+  "total_trains": 98,
+  "total_rows": 553,
+  "corridor_stations": [
+    "MMCT",
+    "HWH",
+    "CNB",
+    "KOTA",
+    "TDL",
+    "DHN",
+    "RTM",
+    "PRYJ",
+    "ETW",
+    "DDU",
+    "BRC",
+    "ALJN",
+    "GZB",
+    "ST",
+    "NDLS",
+    "MTJ"
+  ],
+  "train_types": {
+    "Superfast": 33,
+    "MailExpress": 30,
+    "Rajdhani": 18,
+    "VandeBharat": 5,
+    "Shatabdi": 5,
+    "Duronto": 4,
+    "Freight": 2,
+    "Tejas": 1
+  },
+  "source": "RailYatri Live API (PriceHop Stealth Intercept)",
+  "files": {
+    "primary_schedules": "C:\\Users\\milan\\OneDrive\\Documents\\RailSystem\\data\\processed\\train_paths.csv",
+    "backup_2026_schedules": "C:\\Users\\milan\\OneDrive\\Documents\\RailSystem\\data\\processed\\train_paths_2026.csv",
+    "stations_layout": "C:\\Users\\milan\\OneDrive\\Documents\\RailSystem\\data\\processed\\stations_layout.csv",
+    "historical_delays": "C:\\Users\\milan\\OneDrive\\Documents\\RailSystem\\data\\processed\\historical_delays.csv"
+  }
+}

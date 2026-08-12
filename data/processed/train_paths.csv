@@ -1,0 +1,554 @@
+train_number,train_name,train_type,priority_weight,direction,station_code,station_name,distance_from_ndls_km,scheduled_arrival_min,scheduled_departure_min,sequence_number,run_days,data_source
+12452,Shram Shakti SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1820,1820,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12452,Shram Shakti SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1619,1621,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12452,Shram Shakti SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1698,1700,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12452,Shram Shakti SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1571,1573,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12452,Shram Shakti SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1457,1459,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12452,Shram Shakti SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1435,1435,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12452,Shram Shakti SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1558,1560,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22436,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,CNB,Kanpur Central,440.0,608,610,1,"Mon,Tue,Wed,Fri,Sat,Sun",RailYatri-2026-Live
+22436,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,TDL,Tundla Junction,210.6,479,481,2,"Mon,Tue,Wed,Fri,Sat,Sun",RailYatri-2026-Live
+22436,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,ETW,Etawah,300.6,529,531,3,"Mon,Tue,Wed,Fri,Sat,Sun",RailYatri-2026-Live
+22436,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,448,450,4,"Mon,Tue,Wed,Fri,Sat,Sun",RailYatri-2026-Live
+22436,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,GZB,Ghaziabad,25.6,374,376,5,"Mon,Tue,Wed,Fri,Sat,Sun",RailYatri-2026-Live
+22436,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,NDLS,New Delhi,0.0,360,360,6,"Mon,Tue,Wed,Fri,Sat,Sun",RailYatri-2026-Live
+22436,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,MTJ,Mathura Junction,141.0,439,441,7,"Mon,Tue,Wed,Fri,Sat,Sun",RailYatri-2026-Live
+22426,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,CNB,Kanpur Central,440.0,660,660,1,"Mon,Tue,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22426,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,TDL,Tundla Junction,210.6,495,497,2,"Mon,Tue,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22426,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,ETW,Etawah,300.6,560,562,3,"Mon,Tue,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22426,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,456,456,4,"Mon,Tue,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22416,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,CNB,Kanpur Central,440.0,1148,1152,1,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22416,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,TDL,Tundla Junction,210.6,1019,1021,2,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22416,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,ETW,Etawah,300.6,1069,1071,3,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22416,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,988,990,4,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22416,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,GZB,Ghaziabad,25.6,914,916,5,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22416,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,NDLS,New Delhi,0.0,900,900,6,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22416,Vande Bharat Express,VandeBharat,12,NDLS_to_CNB,MTJ,Mathura Junction,141.0,979,981,7,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12004,New Delhi - Lucknow Jn. Swarn Shatabdi Express,Shatabdi,8,NDLS_to_CNB,CNB,Kanpur Central,440.0,683,683,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12004,New Delhi - Lucknow Jn. Swarn Shatabdi Express,Shatabdi,8,NDLS_to_CNB,TDL,Tundla Junction,210.6,520,522,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12004,New Delhi - Lucknow Jn. Swarn Shatabdi Express,Shatabdi,8,NDLS_to_CNB,ETW,Etawah,300.6,584,586,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12004,New Delhi - Lucknow Jn. Swarn Shatabdi Express,Shatabdi,8,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,467,467,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12004,New Delhi - Lucknow Jn. Swarn Shatabdi Express,Shatabdi,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,402,402,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12004,New Delhi - Lucknow Jn. Swarn Shatabdi Express,Shatabdi,8,NDLS_to_CNB,NDLS,New Delhi,0.0,370,370,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12004,New Delhi - Lucknow Jn. Swarn Shatabdi Express,Shatabdi,8,NDLS_to_CNB,MTJ,Mathura Junction,141.0,470,472,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+13052,Netaji Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,2265,2265,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+13052,Netaji Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,2042,2044,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+13052,Netaji Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,2129,2131,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+13052,Netaji Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1950,1950,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+13052,Netaji Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1862,1862,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+13052,Netaji Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1974,1976,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+18102,Jammu Tawi - Tatanagar Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,2300,2305,1,"Tue,Thu,Sun",RailYatri-2026-Live
+18102,Jammu Tawi - Tatanagar Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,2072,2074,2,"Tue,Thu,Sun",RailYatri-2026-Live
+18102,Jammu Tawi - Tatanagar Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,2161,2163,3,"Tue,Thu,Sun",RailYatri-2026-Live
+18102,Jammu Tawi - Tatanagar Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1968,1970,4,"Tue,Thu,Sun",RailYatri-2026-Live
+18102,Jammu Tawi - Tatanagar Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1886,1888,5,"Tue,Thu,Sun",RailYatri-2026-Live
+18102,Jammu Tawi - Tatanagar Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,2003,2005,6,"Tue,Thu,Sun",RailYatri-2026-Live
+12876,Neelachal Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,795,795,1,"Tue,Fri,Sun",RailYatri-2026-Live
+12876,Neelachal Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,593,595,2,"Tue,Fri,Sun",RailYatri-2026-Live
+12876,Neelachal Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,672,674,3,"Tue,Fri,Sun",RailYatri-2026-Live
+12876,Neelachal Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,545,545,4,"Tue,Fri,Sun",RailYatri-2026-Live
+15484,Sikkim Mahananda Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,885,885,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15484,Sikkim Mahananda Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,671,673,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15484,Sikkim Mahananda Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,755,757,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15484,Sikkim Mahananda Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,590,590,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15484,Sikkim Mahananda Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,498,498,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15484,Sikkim Mahananda Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,606,608,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12506,North East SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,805,815,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12506,North East SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,603,605,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12506,North East SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,682,684,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12506,North East SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,553,555,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12488,Seemanchal Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,850,855,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12488,Seemanchal Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,667,669,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12488,Seemanchal Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,739,741,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12488,Seemanchal Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,580,582,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12488,Seemanchal Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,517,519,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12488,Seemanchal Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,611,613,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02570,New Delhi - Darbhanga Clone Humsafar Special,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1075,1080,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02570,New Delhi - Darbhanga Clone Humsafar Special,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,898,900,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02570,New Delhi - Darbhanga Clone Humsafar Special,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,967,969,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02570,New Delhi - Darbhanga Clone Humsafar Special,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,855,857,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02570,New Delhi - Darbhanga Clone Humsafar Special,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,755,757,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02570,New Delhi - Darbhanga Clone Humsafar Special,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,735,735,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02570,New Delhi - Darbhanga Clone Humsafar Special,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,844,846,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12398,Mahabodhi SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1075,1080,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12398,Mahabodhi SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,903,905,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12398,Mahabodhi SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,970,972,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12398,Mahabodhi SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,845,847,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12398,Mahabodhi SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,764,766,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12398,Mahabodhi SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,745,745,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12398,Mahabodhi SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,851,853,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12566,Bihar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1090,1095,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12566,Bihar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,921,923,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12566,Bihar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,987,989,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12566,Bihar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,880,882,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12566,Bihar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,784,786,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12566,Bihar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,765,765,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12566,Bihar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,869,871,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12420,Gomti Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1185,1190,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12420,Gomti Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,971,973,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12420,Gomti Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1055,1057,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12420,Gomti Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,886,891,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12420,Gomti Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,809,811,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12420,Gomti Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,775,775,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12420,Gomti Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,906,908,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+82502,New Delhi - Lucknow Jn. IRCTC Tejas Express,Tejas,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1235,1240,1,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+82502,New Delhi - Lucknow Jn. IRCTC Tejas Express,Tejas,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1076,1078,2,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+82502,New Delhi - Lucknow Jn. IRCTC Tejas Express,Tejas,10,NDLS_to_CNB,ETW,Etawah,300.6,1138,1140,3,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+82502,New Delhi - Lucknow Jn. IRCTC Tejas Express,Tejas,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1038,1040,4,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+82502,New Delhi - Lucknow Jn. IRCTC Tejas Express,Tejas,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,962,964,5,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+82502,New Delhi - Lucknow Jn. IRCTC Tejas Express,Tejas,10,NDLS_to_CNB,NDLS,New Delhi,0.0,930,930,6,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+82502,New Delhi - Lucknow Jn. IRCTC Tejas Express,Tejas,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1028,1030,7,"Mon,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12878,New Delhi - Ranchi Garib Rath Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1250,1255,1,"Tue,Thu,Sun",RailYatri-2026-Live
+12878,New Delhi - Ranchi Garib Rath Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1104,1106,2,"Tue,Thu,Sun",RailYatri-2026-Live
+12878,New Delhi - Ranchi Garib Rath Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1161,1163,3,"Tue,Thu,Sun",RailYatri-2026-Live
+12878,New Delhi - Ranchi Garib Rath Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1069,1071,4,"Tue,Thu,Sun",RailYatri-2026-Live
+12878,New Delhi - Ranchi Garib Rath Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,986,988,5,"Tue,Thu,Sun",RailYatri-2026-Live
+12878,New Delhi - Ranchi Garib Rath Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,970,970,6,"Tue,Thu,Sun",RailYatri-2026-Live
+12878,New Delhi - Ranchi Garib Rath Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1060,1062,7,"Tue,Thu,Sun",RailYatri-2026-Live
+12424,New Delhi - Dibrugarh Rajdhani Express,Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1260,1265,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12424,New Delhi - Dibrugarh Rajdhani Express,Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1114,1116,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12424,New Delhi - Dibrugarh Rajdhani Express,Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1171,1173,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12424,New Delhi - Dibrugarh Rajdhani Express,Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1079,1081,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12424,New Delhi - Dibrugarh Rajdhani Express,Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,996,998,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12424,New Delhi - Dibrugarh Rajdhani Express,Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,980,980,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12424,New Delhi - Dibrugarh Rajdhani Express,Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1070,1072,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12314,New Delhi - Sealdah Rajdhani Express,Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1270,1275,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12314,New Delhi - Sealdah Rajdhani Express,Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1124,1126,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12314,New Delhi - Sealdah Rajdhani Express,Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1181,1183,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12314,New Delhi - Sealdah Rajdhani Express,Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1089,1091,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12314,New Delhi - Sealdah Rajdhani Express,Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1006,1008,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12314,New Delhi - Sealdah Rajdhani Express,Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,990,990,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12314,New Delhi - Sealdah Rajdhani Express,Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1080,1082,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12302,New Delhi - Howrah Rajdhani Express (Via Gaya),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1290,1295,1,"Mon,Tue,Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12302,New Delhi - Howrah Rajdhani Express (Via Gaya),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1144,1146,2,"Mon,Tue,Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12302,New Delhi - Howrah Rajdhani Express (Via Gaya),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1201,1203,3,"Mon,Tue,Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12302,New Delhi - Howrah Rajdhani Express (Via Gaya),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1109,1111,4,"Mon,Tue,Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12302,New Delhi - Howrah Rajdhani Express (Via Gaya),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1026,1028,5,"Mon,Tue,Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12302,New Delhi - Howrah Rajdhani Express (Via Gaya),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1010,1010,6,"Mon,Tue,Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12302,New Delhi - Howrah Rajdhani Express (Via Gaya),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1100,1102,7,"Mon,Tue,Wed,Thu,Sat,Sun",RailYatri-2026-Live
+20818,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Sambalpur City),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1300,1305,1,Sun,RailYatri-2026-Live
+20818,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Sambalpur City),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1154,1156,2,Sun,RailYatri-2026-Live
+20818,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Sambalpur City),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1211,1213,3,Sun,RailYatri-2026-Live
+20818,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Sambalpur City),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1119,1121,4,Sun,RailYatri-2026-Live
+20818,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Sambalpur City),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1036,1038,5,Sun,RailYatri-2026-Live
+20818,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Sambalpur City),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1020,1020,6,Sun,RailYatri-2026-Live
+20818,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Sambalpur City),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1110,1112,7,Sun,RailYatri-2026-Live
+12310,New Delhi - Rajendra Nagar T Tejas Rajdhani Express,Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1310,1315,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12310,New Delhi - Rajendra Nagar T Tejas Rajdhani Express,Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1164,1166,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12310,New Delhi - Rajendra Nagar T Tejas Rajdhani Express,Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1221,1223,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12310,New Delhi - Rajendra Nagar T Tejas Rajdhani Express,Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1129,1131,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12310,New Delhi - Rajendra Nagar T Tejas Rajdhani Express,Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1046,1048,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12310,New Delhi - Rajendra Nagar T Tejas Rajdhani Express,Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1030,1030,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12310,New Delhi - Rajendra Nagar T Tejas Rajdhani Express,Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1120,1122,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12394,Sampoorna Kranti SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1342,1350,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12394,Sampoorna Kranti SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1190,1192,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12394,Sampoorna Kranti SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1249,1251,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12394,Sampoorna Kranti SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1153,1155,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12394,Sampoorna Kranti SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1067,1069,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12394,Sampoorna Kranti SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1050,1050,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12394,Sampoorna Kranti SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1144,1146,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15708,Amrapali Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1465,1470,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15708,Amrapali Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1233,1235,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15708,Amrapali Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1324,1326,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15708,Amrapali Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1175,1177,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12304,Poorva Express (Via Patna) ,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1375,1385,1,"Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12304,Poorva Express (Via Patna) ,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1211,1213,2,"Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12304,Poorva Express (Via Patna) ,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1275,1277,3,"Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12304,Poorva Express (Via Patna) ,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1153,1155,4,"Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12304,Poorva Express (Via Patna) ,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1078,1080,5,"Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12304,Poorva Express (Via Patna) ,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1060,1060,6,"Wed,Thu,Sat,Sun",RailYatri-2026-Live
+12304,Poorva Express (Via Patna) ,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1161,1163,7,"Wed,Thu,Sat,Sun",RailYatri-2026-Live
+02564,New Delhi - Barauni Fare Clone Special,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1430,1430,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02564,New Delhi - Barauni Fare Clone Special,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1245,1247,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02564,New Delhi - Barauni Fare Clone Special,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1318,1320,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02564,New Delhi - Barauni Fare Clone Special,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1201,1203,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02564,New Delhi - Barauni Fare Clone Special,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1096,1098,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02564,New Delhi - Barauni Fare Clone Special,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1075,1075,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+02564,New Delhi - Barauni Fare Clone Special,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1189,1191,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14006,Lichchavi Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1455,1460,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14006,Lichchavi Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1263,1265,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14006,Lichchavi Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1339,1341,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14006,Lichchavi Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1195,1197,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14006,Lichchavi Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1107,1109,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14006,Lichchavi Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1205,1207,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22362,New Delhi - Rajendra Nagar T Amrit Bharat Express,Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1186,1188,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22362,New Delhi - Rajendra Nagar T Amrit Bharat Express,Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1150,1150,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12560,Shiv Ganga SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1500,1505,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12560,Shiv Ganga SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1346,1348,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12560,Shiv Ganga SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1407,1409,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12560,Shiv Ganga SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1309,1311,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12560,Shiv Ganga SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1222,1224,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12560,Shiv Ganga SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1205,1205,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12560,Shiv Ganga SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1300,1302,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12226,Kaifiyaat SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1555,1560,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12226,Kaifiyaat SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1393,1395,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12226,Kaifiyaat SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1456,1458,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12226,Kaifiyaat SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1333,1335,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12226,Kaifiyaat SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1260,1262,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12226,Kaifiyaat SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1344,1346,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15566,Vaishali Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1585,1590,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15566,Vaishali Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1405,1407,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15566,Vaishali Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1476,1478,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15566,Vaishali Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1353,1355,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15566,Vaishali Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1283,1285,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15566,Vaishali Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1240,1240,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15566,Vaishali Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1351,1353,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14152,Anand Vihar T - Kanpur Central Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1820,1820,1,Sun,RailYatri-2026-Live
+14152,Anand Vihar T - Kanpur Central Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1437,1439,2,Sun,RailYatri-2026-Live
+14152,Anand Vihar T - Kanpur Central Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1587,1589,3,Sun,RailYatri-2026-Live
+14152,Anand Vihar T - Kanpur Central Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1343,1345,4,Sun,RailYatri-2026-Live
+20802,Magadh Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1660,1665,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+20802,Magadh Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1454,1456,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+20802,Magadh Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1535,1537,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+20802,Magadh Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1368,1370,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+20802,Magadh Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1288,1290,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+20802,Magadh Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1265,1265,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+20802,Magadh Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1392,1394,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12562,Swatantrata Senani Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1595,1600,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12562,Swatantrata Senani Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1428,1430,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12562,Swatantrata Senani Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1494,1496,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12562,Swatantrata Senani Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1378,1380,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12562,Swatantrata Senani Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1294,1296,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12562,Swatantrata Senani Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1275,1275,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12562,Swatantrata Senani Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1378,1380,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14218,Unchahar Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1770,1770,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14218,Unchahar Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1528,1530,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14218,Unchahar Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1623,1625,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14218,Unchahar Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1410,1410,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14218,Unchahar Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1333,1333,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14218,Unchahar Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1455,1457,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12556,Gorakhdham SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1615,1625,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12556,Gorakhdham SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1443,1445,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12556,Gorakhdham SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1510,1512,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12556,Gorakhdham SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1402,1404,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12556,Gorakhdham SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1304,1306,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12556,Gorakhdham SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1270,1285,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12556,Gorakhdham SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1391,1393,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+04072,New Delhi - Supaul Summer Special,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1518,1518,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+04072,New Delhi - Supaul Summer Special,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1332,1332,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+04072,New Delhi - Supaul Summer Special,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1295,1295,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+04072,New Delhi - Supaul Summer Special,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1497,1499,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15744,Farakka Express (Via Ayodhya Cantt.),MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1815,1825,1,"Tue,Thu,Fri,Sun",RailYatri-2026-Live
+15744,Farakka Express (Via Ayodhya Cantt.),MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1556,1558,2,"Tue,Thu,Fri,Sun",RailYatri-2026-Live
+15744,Farakka Express (Via Ayodhya Cantt.),MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1658,1660,3,"Tue,Thu,Fri,Sun",RailYatri-2026-Live
+15744,Farakka Express (Via Ayodhya Cantt.),MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1455,1460,4,"Tue,Thu,Fri,Sun",RailYatri-2026-Live
+15744,Farakka Express (Via Ayodhya Cantt.),MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1345,1347,5,"Tue,Thu,Fri,Sun",RailYatri-2026-Live
+15744,Farakka Express (Via Ayodhya Cantt.),MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1477,1479,6,"Tue,Thu,Fri,Sun",RailYatri-2026-Live
+12428,Anand Vihar T - Rewa SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1635,1640,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12428,Anand Vihar T - Rewa SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1480,1482,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12428,Anand Vihar T - Rewa SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1541,1543,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12428,Anand Vihar T - Rewa SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1420,1422,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12428,Anand Vihar T - Rewa SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1353,1355,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12428,Anand Vihar T - Rewa SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1433,1435,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12418,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1670,1675,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12418,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1493,1495,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12418,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1562,1564,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12418,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1435,1437,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12418,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1362,1364,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12418,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1330,1330,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12418,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1439,1441,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12582,New Delhi - Banaras SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1400,1402,1,"Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12582,New Delhi - Banaras SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1370,1370,2,"Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14118,Kalindi Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,2005,2010,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14118,Kalindi Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1678,1680,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14118,Kalindi Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1806,1808,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14118,Kalindi Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1486,1488,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14118,Kalindi Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1412,1414,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14118,Kalindi Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1579,1581,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+19603,Daurai (Ajmer) - Godda Weekly Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1500,1502,1,Sun,RailYatri-2026-Live
+19603,Daurai (Ajmer) - Godda Weekly Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1428,1430,2,Sun,RailYatri-2026-Live
+19603,Daurai (Ajmer) - Godda Weekly Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1492,1494,3,Sun,RailYatri-2026-Live
+15657,Brahmaputra Mail,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1765,1770,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15657,Brahmaputra Mail,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1573,1575,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15657,Brahmaputra Mail,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1648,1650,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15657,Brahmaputra Mail,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1525,1527,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22812,New Delhi - Bhubaneswar Tejas Rajdhani Express (via Adra),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1300,1305,1,"Mon,Fri",RailYatri-2026-Live
+22812,New Delhi - Bhubaneswar Tejas Rajdhani Express (via Adra),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1154,1156,2,"Mon,Fri",RailYatri-2026-Live
+22812,New Delhi - Bhubaneswar Tejas Rajdhani Express (via Adra),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1211,1213,3,"Mon,Fri",RailYatri-2026-Live
+22812,New Delhi - Bhubaneswar Tejas Rajdhani Express (via Adra),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1119,1121,4,"Mon,Fri",RailYatri-2026-Live
+22812,New Delhi - Bhubaneswar Tejas Rajdhani Express (via Adra),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1036,1038,5,"Mon,Fri",RailYatri-2026-Live
+22812,New Delhi - Bhubaneswar Tejas Rajdhani Express (via Adra),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1020,1020,6,"Mon,Fri",RailYatri-2026-Live
+22812,New Delhi - Bhubaneswar Tejas Rajdhani Express (via Adra),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1110,1112,7,"Mon,Fri",RailYatri-2026-Live
+20840,New Delhi - Ranchi Rajdhani Express (Via Bokaro Steel City),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1250,1255,1,"Mon,Fri",RailYatri-2026-Live
+20840,New Delhi - Ranchi Rajdhani Express (Via Bokaro Steel City),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1104,1106,2,"Mon,Fri",RailYatri-2026-Live
+20840,New Delhi - Ranchi Rajdhani Express (Via Bokaro Steel City),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1161,1163,3,"Mon,Fri",RailYatri-2026-Live
+20840,New Delhi - Ranchi Rajdhani Express (Via Bokaro Steel City),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1069,1071,4,"Mon,Fri",RailYatri-2026-Live
+20840,New Delhi - Ranchi Rajdhani Express (Via Bokaro Steel City),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,986,988,5,"Mon,Fri",RailYatri-2026-Live
+20840,New Delhi - Ranchi Rajdhani Express (Via Bokaro Steel City),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,970,970,6,"Mon,Fri",RailYatri-2026-Live
+20840,New Delhi - Ranchi Rajdhani Express (Via Bokaro Steel City),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1060,1062,7,"Mon,Fri",RailYatri-2026-Live
+12260,Bikaner - Sealdah AC Duronto Express,Duronto,8,NDLS_to_CNB,CNB,Kanpur Central,440.0,1475,1475,1,"Mon,Tue,Thu,Fri",RailYatri-2026-Live
+12260,Bikaner - Sealdah AC Duronto Express,Duronto,8,NDLS_to_CNB,TDL,Tundla Junction,210.6,1324,1326,2,"Mon,Tue,Thu,Fri",RailYatri-2026-Live
+12260,Bikaner - Sealdah AC Duronto Express,Duronto,8,NDLS_to_CNB,ETW,Etawah,300.6,1383,1385,3,"Mon,Tue,Thu,Fri",RailYatri-2026-Live
+12260,Bikaner - Sealdah AC Duronto Express,Duronto,8,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1288,1290,4,"Mon,Tue,Thu,Fri",RailYatri-2026-Live
+12260,Bikaner - Sealdah AC Duronto Express,Duronto,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,1202,1204,5,"Mon,Tue,Thu,Fri",RailYatri-2026-Live
+12260,Bikaner - Sealdah AC Duronto Express,Duronto,8,NDLS_to_CNB,NDLS,New Delhi,0.0,1185,1185,6,"Mon,Tue,Thu,Fri",RailYatri-2026-Live
+12260,Bikaner - Sealdah AC Duronto Express,Duronto,8,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1278,1280,7,"Mon,Tue,Thu,Fri",RailYatri-2026-Live
+22434,Suhaildev SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1510,1515,1,"Mon,Fri",RailYatri-2026-Live
+22434,Suhaildev SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1366,1368,2,"Mon,Fri",RailYatri-2026-Live
+22434,Suhaildev SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1422,1424,3,"Mon,Fri",RailYatri-2026-Live
+22434,Suhaildev SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1331,1333,4,"Mon,Fri",RailYatri-2026-Live
+22434,Suhaildev SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1247,1249,5,"Mon,Fri",RailYatri-2026-Live
+22434,Suhaildev SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1322,1324,6,"Mon,Fri",RailYatri-2026-Live
+22406,Anand Vihar T - Bhagalpur Garib Rath Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1332,1337,1,"Mon,Wed,Fri",RailYatri-2026-Live
+22406,Anand Vihar T - Bhagalpur Garib Rath Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1173,1175,2,"Mon,Wed,Fri",RailYatri-2026-Live
+22406,Anand Vihar T - Bhagalpur Garib Rath Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1235,1237,3,"Mon,Wed,Fri",RailYatri-2026-Live
+22406,Anand Vihar T - Bhagalpur Garib Rath Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1133,1135,4,"Mon,Wed,Fri",RailYatri-2026-Live
+12528,Anand Vihar T - Chhapra SF Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1295,1300,1,Mon,RailYatri-2026-Live
+12528,Anand Vihar T - Chhapra SF Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1142,1144,2,Mon,RailYatri-2026-Live
+12528,Anand Vihar T - Chhapra SF Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1202,1204,3,Mon,RailYatri-2026-Live
+12528,Anand Vihar T - Chhapra SF Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1088,1090,4,Mon,RailYatri-2026-Live
+12528,Anand Vihar T - Chhapra SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1016,1018,5,Mon,RailYatri-2026-Live
+12528,Anand Vihar T - Chhapra SF Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1095,1097,6,Mon,RailYatri-2026-Live
+12034,New Delhi - Kanpur Central Shatabdi Express,Shatabdi,8,NDLS_to_CNB,CNB,Kanpur Central,440.0,1250,1250,1,"Mon,Tue,Wed,Thu,Fri,Sat",RailYatri-2026-Live
+12034,New Delhi - Kanpur Central Shatabdi Express,Shatabdi,8,NDLS_to_CNB,TDL,Tundla Junction,210.6,1088,1090,2,"Mon,Tue,Wed,Thu,Fri,Sat",RailYatri-2026-Live
+12034,New Delhi - Kanpur Central Shatabdi Express,Shatabdi,8,NDLS_to_CNB,ETW,Etawah,300.6,1152,1154,3,"Mon,Tue,Wed,Thu,Fri,Sat",RailYatri-2026-Live
+12034,New Delhi - Kanpur Central Shatabdi Express,Shatabdi,8,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1038,1040,4,"Mon,Tue,Wed,Thu,Fri,Sat",RailYatri-2026-Live
+12034,New Delhi - Kanpur Central Shatabdi Express,Shatabdi,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,972,974,5,"Mon,Tue,Wed,Thu,Fri,Sat",RailYatri-2026-Live
+12034,New Delhi - Kanpur Central Shatabdi Express,Shatabdi,8,NDLS_to_CNB,NDLS,New Delhi,0.0,940,940,6,"Mon,Tue,Wed,Thu,Fri,Sat",RailYatri-2026-Live
+12034,New Delhi - Kanpur Central Shatabdi Express,Shatabdi,8,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1039,1041,7,"Mon,Tue,Wed,Thu,Fri,Sat",RailYatri-2026-Live
+12382,Poorva Express (Via Gaya),Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1375,1375,1,"Mon,Tue,Fri",RailYatri-2026-Live
+12382,Poorva Express (Via Gaya),Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1211,1213,2,"Mon,Tue,Fri",RailYatri-2026-Live
+12382,Poorva Express (Via Gaya),Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1275,1277,3,"Mon,Tue,Fri",RailYatri-2026-Live
+12382,Poorva Express (Via Gaya),Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1153,1153,4,"Mon,Tue,Fri",RailYatri-2026-Live
+12382,Poorva Express (Via Gaya),Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1078,1080,5,"Mon,Tue,Fri",RailYatri-2026-Live
+12382,Poorva Express (Via Gaya),Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1060,1060,6,"Mon,Tue,Fri",RailYatri-2026-Live
+12382,Poorva Express (Via Gaya),Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1161,1163,7,"Mon,Tue,Fri",RailYatri-2026-Live
+22582,New Delhi - Ballia SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1400,1402,1,"Mon,Tue",RailYatri-2026-Live
+22582,New Delhi - Ballia SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1370,1370,2,"Mon,Tue",RailYatri-2026-Live
+15026,Anand Vihar T - Mau Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1145,1155,1,"Mon,Fri",RailYatri-2026-Live
+15026,Anand Vihar T - Mau Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,973,975,2,"Mon,Fri",RailYatri-2026-Live
+15026,Anand Vihar T - Mau Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1041,1043,3,"Mon,Fri",RailYatri-2026-Live
+15026,Anand Vihar T - Mau Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,898,900,4,"Mon,Fri",RailYatri-2026-Live
+15026,Anand Vihar T - Mau Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,833,835,5,"Mon,Fri",RailYatri-2026-Live
+15026,Anand Vihar T - Mau Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,921,923,6,"Mon,Fri",RailYatri-2026-Live
+12816,Nandan Kanan Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,795,795,1,"Mon,Wed,Thu,Sat",RailYatri-2026-Live
+12816,Nandan Kanan Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,593,595,2,"Mon,Wed,Thu,Sat",RailYatri-2026-Live
+12816,Nandan Kanan Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,672,674,3,"Mon,Wed,Thu,Sat",RailYatri-2026-Live
+12816,Nandan Kanan Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,545,545,4,"Mon,Wed,Thu,Sat",RailYatri-2026-Live
+15734,Farakka Express (Via Sultanpur),MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1815,1825,1,"Mon,Wed,Sat",RailYatri-2026-Live
+15734,Farakka Express (Via Sultanpur),MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1556,1558,2,"Mon,Wed,Sat",RailYatri-2026-Live
+15734,Farakka Express (Via Sultanpur),MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1658,1660,3,"Mon,Wed,Sat",RailYatri-2026-Live
+15734,Farakka Express (Via Sultanpur),MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1455,1460,4,"Mon,Wed,Sat",RailYatri-2026-Live
+15734,Farakka Express (Via Sultanpur),MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1345,1347,5,"Mon,Wed,Sat",RailYatri-2026-Live
+15734,Farakka Express (Via Sultanpur),MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1477,1479,6,"Mon,Wed,Sat",RailYatri-2026-Live
+22824,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Tatanagar),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1300,1300,1,"Tue,Wed,Thu,Sat",RailYatri-2026-Live
+22824,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Tatanagar),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1154,1156,2,"Tue,Wed,Thu,Sat",RailYatri-2026-Live
+22824,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Tatanagar),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1211,1213,3,"Tue,Wed,Thu,Sat",RailYatri-2026-Live
+22824,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Tatanagar),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1119,1121,4,"Tue,Wed,Thu,Sat",RailYatri-2026-Live
+22824,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Tatanagar),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1036,1038,5,"Tue,Wed,Thu,Sat",RailYatri-2026-Live
+22824,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Tatanagar),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1020,1020,6,"Tue,Wed,Thu,Sat",RailYatri-2026-Live
+22824,New Delhi - Bhubaneswar Tejas Rajdhani Express (Via Tatanagar),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1110,1112,7,"Tue,Wed,Thu,Sat",RailYatri-2026-Live
+12436,Anand Vihar T - Jaynagar Garib Rath Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1332,1337,1,"Tue,Sat",RailYatri-2026-Live
+12436,Anand Vihar T - Jaynagar Garib Rath Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1173,1175,2,"Tue,Sat",RailYatri-2026-Live
+12436,Anand Vihar T - Jaynagar Garib Rath Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1235,1237,3,"Tue,Sat",RailYatri-2026-Live
+12436,Anand Vihar T - Jaynagar Garib Rath Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1133,1135,4,"Tue,Sat",RailYatri-2026-Live
+15558,Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1210,1215,1,"Tue,Fri",RailYatri-2026-Live
+15558,Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1042,1044,2,"Tue,Fri",RailYatri-2026-Live
+15558,Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1108,1110,3,"Tue,Fri",RailYatri-2026-Live
+15558,Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1000,1002,4,"Tue,Fri",RailYatri-2026-Live
+15706,Champaran Humsafar Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1295,1300,1,"Tue,Fri",RailYatri-2026-Live
+15706,Champaran Humsafar Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1130,1132,2,"Tue,Fri",RailYatri-2026-Live
+15706,Champaran Humsafar Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1195,1197,3,"Tue,Fri",RailYatri-2026-Live
+15706,Champaran Humsafar Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1088,1090,4,"Tue,Fri",RailYatri-2026-Live
+12874,Jharkhand Swarna Jayanti Express (Via Barkakana),Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1545,1545,1,"Tue,Wed,Fri",RailYatri-2026-Live
+12874,Jharkhand Swarna Jayanti Express (Via Barkakana),Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1382,1384,2,"Tue,Wed,Fri",RailYatri-2026-Live
+12874,Jharkhand Swarna Jayanti Express (Via Barkakana),Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1446,1448,3,"Tue,Wed,Fri",RailYatri-2026-Live
+12874,Jharkhand Swarna Jayanti Express (Via Barkakana),Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1343,1343,4,"Tue,Wed,Fri",RailYatri-2026-Live
+12274,New Delhi - Howrah Duronto Express,Duronto,8,NDLS_to_CNB,CNB,Kanpur Central,440.0,1055,1060,1,"Tue,Sat",RailYatri-2026-Live
+12274,New Delhi - Howrah Duronto Express,Duronto,8,NDLS_to_CNB,TDL,Tundla Junction,210.6,899,901,2,"Tue,Sat",RailYatri-2026-Live
+12274,New Delhi - Howrah Duronto Express,Duronto,8,NDLS_to_CNB,ETW,Etawah,300.6,960,962,3,"Tue,Sat",RailYatri-2026-Live
+12274,New Delhi - Howrah Duronto Express,Duronto,8,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,861,863,4,"Tue,Sat",RailYatri-2026-Live
+12274,New Delhi - Howrah Duronto Express,Duronto,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,772,774,5,"Tue,Sat",RailYatri-2026-Live
+12274,New Delhi - Howrah Duronto Express,Duronto,8,NDLS_to_CNB,NDLS,New Delhi,0.0,755,755,6,"Tue,Sat",RailYatri-2026-Live
+12274,New Delhi - Howrah Duronto Express,Duronto,8,NDLS_to_CNB,MTJ,Mathura Junction,141.0,851,853,7,"Tue,Sat",RailYatri-2026-Live
+12350,New Delhi - Godda Humsafar Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1755,1760,1,Tue,RailYatri-2026-Live
+12350,New Delhi - Godda Humsafar Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1583,1585,2,Tue,RailYatri-2026-Live
+12350,New Delhi - Godda Humsafar Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1650,1652,3,Tue,RailYatri-2026-Live
+12350,New Delhi - Godda Humsafar Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1542,1544,4,Tue,RailYatri-2026-Live
+12350,New Delhi - Godda Humsafar Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1444,1446,5,Tue,RailYatri-2026-Live
+12350,New Delhi - Godda Humsafar Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1425,1425,6,Tue,RailYatri-2026-Live
+12350,New Delhi - Godda Humsafar Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1531,1533,7,Tue,RailYatri-2026-Live
+22858,Anand Vihar T - Santragachi SF Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1165,1170,1,Tue,RailYatri-2026-Live
+22858,Anand Vihar T - Santragachi SF Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,953,955,2,Tue,RailYatri-2026-Live
+22858,Anand Vihar T - Santragachi SF Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1036,1038,3,Tue,RailYatri-2026-Live
+22858,Anand Vihar T - Santragachi SF Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,900,902,4,Tue,RailYatri-2026-Live
+20408,New Delhi - Ranchi Rajdhani Express (Via Japla),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1250,1255,1,Wed,RailYatri-2026-Live
+20408,New Delhi - Ranchi Rajdhani Express (Via Japla),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1104,1106,2,Wed,RailYatri-2026-Live
+20408,New Delhi - Ranchi Rajdhani Express (Via Japla),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1161,1163,3,Wed,RailYatri-2026-Live
+20408,New Delhi - Ranchi Rajdhani Express (Via Japla),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1069,1071,4,Wed,RailYatri-2026-Live
+20408,New Delhi - Ranchi Rajdhani Express (Via Japla),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,986,988,5,Wed,RailYatri-2026-Live
+20408,New Delhi - Ranchi Rajdhani Express (Via Japla),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,970,970,6,Wed,RailYatri-2026-Live
+20408,New Delhi - Ranchi Rajdhani Express (Via Japla),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1060,1062,7,Wed,RailYatri-2026-Live
+18310,Jammu Tawi - Sambalpur Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,2300,2300,1,"Wed,Fri,Sat,Mon",RailYatri-2026-Live
+18310,Jammu Tawi - Sambalpur Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,2072,2074,2,"Wed,Fri,Sat,Mon",RailYatri-2026-Live
+18310,Jammu Tawi - Sambalpur Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,2161,2163,3,"Wed,Fri,Sat,Mon",RailYatri-2026-Live
+18310,Jammu Tawi - Sambalpur Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1968,1968,4,"Wed,Fri,Sat,Mon",RailYatri-2026-Live
+18310,Jammu Tawi - Sambalpur Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1888,1888,5,"Wed,Fri,Sat,Mon",RailYatri-2026-Live
+18310,Jammu Tawi - Sambalpur Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,2003,2005,6,"Wed,Fri,Sat,Mon",RailYatri-2026-Live
+12282,New Delhi - Bhubaneswar Duronto Express,Duronto,8,NDLS_to_CNB,CNB,Kanpur Central,440.0,1055,1060,1,Thu,RailYatri-2026-Live
+12282,New Delhi - Bhubaneswar Duronto Express,Duronto,8,NDLS_to_CNB,TDL,Tundla Junction,210.6,899,901,2,Thu,RailYatri-2026-Live
+12282,New Delhi - Bhubaneswar Duronto Express,Duronto,8,NDLS_to_CNB,ETW,Etawah,300.6,960,962,3,Thu,RailYatri-2026-Live
+12282,New Delhi - Bhubaneswar Duronto Express,Duronto,8,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,861,863,4,Thu,RailYatri-2026-Live
+12282,New Delhi - Bhubaneswar Duronto Express,Duronto,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,772,774,5,Thu,RailYatri-2026-Live
+12282,New Delhi - Bhubaneswar Duronto Express,Duronto,8,NDLS_to_CNB,NDLS,New Delhi,0.0,755,755,6,Thu,RailYatri-2026-Live
+12282,New Delhi - Bhubaneswar Duronto Express,Duronto,8,NDLS_to_CNB,MTJ,Mathura Junction,141.0,851,853,7,Thu,RailYatri-2026-Live
+14038,Poorvottar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1755,1760,1,Thu,RailYatri-2026-Live
+14038,Poorvottar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1583,1585,2,Thu,RailYatri-2026-Live
+14038,Poorvottar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1650,1652,3,Thu,RailYatri-2026-Live
+14038,Poorvottar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1542,1544,4,Thu,RailYatri-2026-Live
+14038,Poorvottar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1444,1446,5,Thu,RailYatri-2026-Live
+14038,Poorvottar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1425,1425,6,Thu,RailYatri-2026-Live
+14038,Poorvottar Sampark Kranti Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1531,1533,7,Thu,RailYatri-2026-Live
+12306,New Delhi - Howrah Rajdhani Express (Via Patna),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1290,1295,1,Fri,RailYatri-2026-Live
+12306,New Delhi - Howrah Rajdhani Express (Via Patna),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1144,1146,2,Fri,RailYatri-2026-Live
+12306,New Delhi - Howrah Rajdhani Express (Via Patna),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1201,1203,3,Fri,RailYatri-2026-Live
+12306,New Delhi - Howrah Rajdhani Express (Via Patna),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1109,1111,4,Fri,RailYatri-2026-Live
+12306,New Delhi - Howrah Rajdhani Express (Via Patna),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,1026,1028,5,Fri,RailYatri-2026-Live
+12306,New Delhi - Howrah Rajdhani Express (Via Patna),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,1010,1010,6,Fri,RailYatri-2026-Live
+12306,New Delhi - Howrah Rajdhani Express (Via Patna),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1100,1102,7,Fri,RailYatri-2026-Live
+12454,New Delhi - Ranchi Rajdhani Express (via Chopan),Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1250,1255,1,Sat,RailYatri-2026-Live
+12454,New Delhi - Ranchi Rajdhani Express (via Chopan),Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,1104,1106,2,Sat,RailYatri-2026-Live
+12454,New Delhi - Ranchi Rajdhani Express (via Chopan),Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1161,1163,3,Sat,RailYatri-2026-Live
+12454,New Delhi - Ranchi Rajdhani Express (via Chopan),Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1069,1071,4,Sat,RailYatri-2026-Live
+12454,New Delhi - Ranchi Rajdhani Express (via Chopan),Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,986,988,5,Sat,RailYatri-2026-Live
+12454,New Delhi - Ranchi Rajdhani Express (via Chopan),Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,970,970,6,Sat,RailYatri-2026-Live
+12454,New Delhi - Ranchi Rajdhani Express (via Chopan),Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1060,1062,7,Sat,RailYatri-2026-Live
+22410,Anand Vihar T - Gaya Garib Rath Express,Superfast,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1510,1515,1,Sat,RailYatri-2026-Live
+22410,Anand Vihar T - Gaya Garib Rath Express,Superfast,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1366,1368,2,Sat,RailYatri-2026-Live
+22410,Anand Vihar T - Gaya Garib Rath Express,Superfast,5,NDLS_to_CNB,ETW,Etawah,300.6,1422,1424,3,Sat,RailYatri-2026-Live
+22410,Anand Vihar T - Gaya Garib Rath Express,Superfast,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,1331,1333,4,Sat,RailYatri-2026-Live
+22410,Anand Vihar T - Gaya Garib Rath Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1247,1249,5,Sat,RailYatri-2026-Live
+22410,Anand Vihar T - Gaya Garib Rath Express,Superfast,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,1322,1324,6,Sat,RailYatri-2026-Live
+14048,Delhi - Sitamarhi Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,CNB,Kanpur Central,440.0,1200,1210,1,Sat,RailYatri-2026-Live
+14048,Delhi - Sitamarhi Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,TDL,Tundla Junction,210.6,1024,1026,2,Sat,RailYatri-2026-Live
+14048,Delhi - Sitamarhi Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,ETW,Etawah,300.6,1093,1095,3,Sat,RailYatri-2026-Live
+14048,Delhi - Sitamarhi Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,982,984,4,Sat,RailYatri-2026-Live
+14048,Delhi - Sitamarhi Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,880,882,5,Sat,RailYatri-2026-Live
+14048,Delhi - Sitamarhi Amrit Bharat Express,MailExpress,5,NDLS_to_CNB,MTJ,Mathura Junction,141.0,971,973,6,Sat,RailYatri-2026-Live
+12417,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,CNB,Kanpur Central,440.0,1465,1470,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12417,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,TDL,Tundla Junction,210.6,920,922,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12417,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,ETW,Etawah,300.6,1134,1136,3,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12417,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,ALJN,Aligarh Junction,155.6,790,792,4,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12417,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,GZB,Ghaziabad,25.6,481,483,5,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12417,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,NDLS,New Delhi,0.0,420,420,6,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12417,Prayagraj Express,Rajdhani,10,NDLS_to_CNB,MTJ,Mathura Junction,141.0,755,757,7,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12040,Shatabdi Express,Shatabdi,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,413,415,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12040,Shatabdi Express,Shatabdi,8,NDLS_to_CNB,NDLS,New Delhi,0.0,380,380,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12017,New Delhi - Dehradun Shatabdi Express,Shatabdi,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,441,443,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12017,New Delhi - Dehradun Shatabdi Express,Shatabdi,8,NDLS_to_CNB,NDLS,New Delhi,0.0,405,405,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15128,Kashi Vishwanath Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,735,737,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15128,Kashi Vishwanath Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,695,695,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12392,Shramjeevi SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,831,833,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12392,Shramjeevi SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,790,790,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12055,Jan Shatabdi Express,Shatabdi,8,NDLS_to_CNB,GZB,Ghaziabad,25.6,953,955,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12055,Jan Shatabdi Express,Shatabdi,8,NDLS_to_CNB,NDLS,New Delhi,0.0,920,920,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15304,New Delhi - Kasganj Intercity Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1041,1043,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+15304,New Delhi - Kasganj Intercity Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,995,995,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+14004,New Delhi - Malda Town Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1124,1126,1,"Thu,Sun",RailYatri-2026-Live
+14004,New Delhi - Malda Town Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1080,1080,2,"Thu,Sun",RailYatri-2026-Live
+12230,Lucknow Mail,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1363,1365,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12230,Lucknow Mail,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1320,1320,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12430,NEW DELHI - LUCKNOW AC SF Express,Superfast,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1443,1445,1,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+12430,NEW DELHI - LUCKNOW AC SF Express,Superfast,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1405,1405,2,"Mon,Tue,Wed,Thu,Fri,Sat,Sun",RailYatri-2026-Live
+22418,Mahamana Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,1163,1165,1,"Mon,Wed,Fri",RailYatri-2026-Live
+22418,Mahamana Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,1120,1120,2,"Mon,Wed,Fri",RailYatri-2026-Live
+19565,Uttaranchal Express,MailExpress,5,NDLS_to_CNB,GZB,Ghaziabad,25.6,2113,2115,1,Sat,RailYatri-2026-Live
+19565,Uttaranchal Express,MailExpress,5,NDLS_to_CNB,NDLS,New Delhi,0.0,2065,2080,2,Sat,RailYatri-2026-Live
+12952,Mumbai Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,NDLS,New Delhi,0.0,350,352,1,Daily,HDN2-Western-Trunk-2026
+12952,Mumbai Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,423,425,2,Daily,HDN2-Western-Trunk-2026
+12952,Mumbai Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,KOTA,Kota Junction,465.0,592,594,3,Daily,HDN2-Western-Trunk-2026
+12952,Mumbai Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,730,732,4,Daily,HDN2-Western-Trunk-2026
+12952,Mumbai Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,871,873,5,Daily,HDN2-Western-Trunk-2026
+12952,Mumbai Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,ST,Surat,1131.0,938,940,6,Daily,HDN2-Western-Trunk-2026
+12952,Mumbai Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1070,1072,7,Daily,HDN2-Western-Trunk-2026
+12951,Mumbai Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,MMCT,Mumbai Central,1384.0,360,362,1,Daily,HDN2-Western-Trunk-2026
+12951,Mumbai Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,ST,Surat,1131.0,492,494,2,Daily,HDN2-Western-Trunk-2026
+12951,Mumbai Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,BRC,Vadodara Junction,1002.0,559,561,3,Daily,HDN2-Western-Trunk-2026
+12951,Mumbai Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,RTM,Ratlam Junction,731.0,700,702,4,Daily,HDN2-Western-Trunk-2026
+12951,Mumbai Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,KOTA,Kota Junction,465.0,838,840,5,Daily,HDN2-Western-Trunk-2026
+12951,Mumbai Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,MTJ,Mathura Junction,141.0,1007,1009,6,Daily,HDN2-Western-Trunk-2026
+12951,Mumbai Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,NDLS,New Delhi,0.0,1080,1082,7,Daily,HDN2-Western-Trunk-2026
+12954,August Kranti Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,NDLS,New Delhi,0.0,380,382,1,Daily,HDN2-Western-Trunk-2026
+12954,August Kranti Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,453,455,2,Daily,HDN2-Western-Trunk-2026
+12954,August Kranti Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,KOTA,Kota Junction,465.0,622,624,3,Daily,HDN2-Western-Trunk-2026
+12954,August Kranti Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,760,762,4,Daily,HDN2-Western-Trunk-2026
+12954,August Kranti Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,901,903,5,Daily,HDN2-Western-Trunk-2026
+12954,August Kranti Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,ST,Surat,1131.0,968,970,6,Daily,HDN2-Western-Trunk-2026
+12954,August Kranti Rajdhani Express,Rajdhani,10,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1100,1102,7,Daily,HDN2-Western-Trunk-2026
+12953,August Kranti Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,MMCT,Mumbai Central,1384.0,390,392,1,Daily,HDN2-Western-Trunk-2026
+12953,August Kranti Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,ST,Surat,1131.0,522,524,2,Daily,HDN2-Western-Trunk-2026
+12953,August Kranti Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,BRC,Vadodara Junction,1002.0,589,591,3,Daily,HDN2-Western-Trunk-2026
+12953,August Kranti Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,RTM,Ratlam Junction,731.0,730,732,4,Daily,HDN2-Western-Trunk-2026
+12953,August Kranti Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,KOTA,Kota Junction,465.0,868,870,5,Daily,HDN2-Western-Trunk-2026
+12953,August Kranti Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,MTJ,Mathura Junction,141.0,1037,1039,6,Daily,HDN2-Western-Trunk-2026
+12953,August Kranti Rajdhani Express (Return),Rajdhani,10,MMCT_to_NDLS,NDLS,New Delhi,0.0,1110,1112,7,Daily,HDN2-Western-Trunk-2026
+20902,Vande Bharat Express (NDLS-MMCT),VandeBharat,12,NDLS_to_MMCT,NDLS,New Delhi,0.0,355,357,1,Daily,HDN2-Western-Trunk-2026
+20902,Vande Bharat Express (NDLS-MMCT),VandeBharat,12,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,428,430,2,Daily,HDN2-Western-Trunk-2026
+20902,Vande Bharat Express (NDLS-MMCT),VandeBharat,12,NDLS_to_MMCT,KOTA,Kota Junction,465.0,597,599,3,Daily,HDN2-Western-Trunk-2026
+20902,Vande Bharat Express (NDLS-MMCT),VandeBharat,12,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,735,737,4,Daily,HDN2-Western-Trunk-2026
+20902,Vande Bharat Express (NDLS-MMCT),VandeBharat,12,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,876,878,5,Daily,HDN2-Western-Trunk-2026
+20902,Vande Bharat Express (NDLS-MMCT),VandeBharat,12,NDLS_to_MMCT,ST,Surat,1131.0,943,945,6,Daily,HDN2-Western-Trunk-2026
+20902,Vande Bharat Express (NDLS-MMCT),VandeBharat,12,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1075,1077,7,Daily,HDN2-Western-Trunk-2026
+20901,Vande Bharat Express (MMCT-NDLS),VandeBharat,12,MMCT_to_NDLS,MMCT,Mumbai Central,1384.0,365,367,1,Daily,HDN2-Western-Trunk-2026
+20901,Vande Bharat Express (MMCT-NDLS),VandeBharat,12,MMCT_to_NDLS,ST,Surat,1131.0,497,499,2,Daily,HDN2-Western-Trunk-2026
+20901,Vande Bharat Express (MMCT-NDLS),VandeBharat,12,MMCT_to_NDLS,BRC,Vadodara Junction,1002.0,564,566,3,Daily,HDN2-Western-Trunk-2026
+20901,Vande Bharat Express (MMCT-NDLS),VandeBharat,12,MMCT_to_NDLS,RTM,Ratlam Junction,731.0,705,707,4,Daily,HDN2-Western-Trunk-2026
+20901,Vande Bharat Express (MMCT-NDLS),VandeBharat,12,MMCT_to_NDLS,KOTA,Kota Junction,465.0,843,845,5,Daily,HDN2-Western-Trunk-2026
+20901,Vande Bharat Express (MMCT-NDLS),VandeBharat,12,MMCT_to_NDLS,MTJ,Mathura Junction,141.0,1012,1014,6,Daily,HDN2-Western-Trunk-2026
+20901,Vande Bharat Express (MMCT-NDLS),VandeBharat,12,MMCT_to_NDLS,NDLS,New Delhi,0.0,1085,1087,7,Daily,HDN2-Western-Trunk-2026
+12926,Paschim Superfast Express,Superfast,5,NDLS_to_MMCT,NDLS,New Delhi,0.0,370,372,1,Daily,HDN2-Western-Trunk-2026
+12926,Paschim Superfast Express,Superfast,5,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,443,445,2,Daily,HDN2-Western-Trunk-2026
+12926,Paschim Superfast Express,Superfast,5,NDLS_to_MMCT,KOTA,Kota Junction,465.0,612,614,3,Daily,HDN2-Western-Trunk-2026
+12926,Paschim Superfast Express,Superfast,5,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,750,752,4,Daily,HDN2-Western-Trunk-2026
+12926,Paschim Superfast Express,Superfast,5,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,891,893,5,Daily,HDN2-Western-Trunk-2026
+12926,Paschim Superfast Express,Superfast,5,NDLS_to_MMCT,ST,Surat,1131.0,958,960,6,Daily,HDN2-Western-Trunk-2026
+12926,Paschim Superfast Express,Superfast,5,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1090,1092,7,Daily,HDN2-Western-Trunk-2026
+12925,Paschim Superfast Express (Return),Superfast,5,MMCT_to_NDLS,MMCT,Mumbai Central,1384.0,375,377,1,Daily,HDN2-Western-Trunk-2026
+12925,Paschim Superfast Express (Return),Superfast,5,MMCT_to_NDLS,ST,Surat,1131.0,507,509,2,Daily,HDN2-Western-Trunk-2026
+12925,Paschim Superfast Express (Return),Superfast,5,MMCT_to_NDLS,BRC,Vadodara Junction,1002.0,574,576,3,Daily,HDN2-Western-Trunk-2026
+12925,Paschim Superfast Express (Return),Superfast,5,MMCT_to_NDLS,RTM,Ratlam Junction,731.0,715,717,4,Daily,HDN2-Western-Trunk-2026
+12925,Paschim Superfast Express (Return),Superfast,5,MMCT_to_NDLS,KOTA,Kota Junction,465.0,853,855,5,Daily,HDN2-Western-Trunk-2026
+12925,Paschim Superfast Express (Return),Superfast,5,MMCT_to_NDLS,MTJ,Mathura Junction,141.0,1022,1024,6,Daily,HDN2-Western-Trunk-2026
+12925,Paschim Superfast Express (Return),Superfast,5,MMCT_to_NDLS,NDLS,New Delhi,0.0,1095,1097,7,Daily,HDN2-Western-Trunk-2026
+12904,Golden Temple Mail,MailExpress,5,NDLS_to_MMCT,NDLS,New Delhi,0.0,400,402,1,Daily,HDN2-Western-Trunk-2026
+12904,Golden Temple Mail,MailExpress,5,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,473,475,2,Daily,HDN2-Western-Trunk-2026
+12904,Golden Temple Mail,MailExpress,5,NDLS_to_MMCT,KOTA,Kota Junction,465.0,642,644,3,Daily,HDN2-Western-Trunk-2026
+12904,Golden Temple Mail,MailExpress,5,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,780,782,4,Daily,HDN2-Western-Trunk-2026
+12904,Golden Temple Mail,MailExpress,5,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,921,923,5,Daily,HDN2-Western-Trunk-2026
+12904,Golden Temple Mail,MailExpress,5,NDLS_to_MMCT,ST,Surat,1131.0,988,990,6,Daily,HDN2-Western-Trunk-2026
+12904,Golden Temple Mail,MailExpress,5,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1120,1122,7,Daily,HDN2-Western-Trunk-2026
+12903,Golden Temple Mail (Return),MailExpress,5,MMCT_to_NDLS,MMCT,Mumbai Central,1384.0,410,412,1,Daily,HDN2-Western-Trunk-2026
+12903,Golden Temple Mail (Return),MailExpress,5,MMCT_to_NDLS,ST,Surat,1131.0,542,544,2,Daily,HDN2-Western-Trunk-2026
+12903,Golden Temple Mail (Return),MailExpress,5,MMCT_to_NDLS,BRC,Vadodara Junction,1002.0,609,611,3,Daily,HDN2-Western-Trunk-2026
+12903,Golden Temple Mail (Return),MailExpress,5,MMCT_to_NDLS,RTM,Ratlam Junction,731.0,750,752,4,Daily,HDN2-Western-Trunk-2026
+12903,Golden Temple Mail (Return),MailExpress,5,MMCT_to_NDLS,KOTA,Kota Junction,465.0,888,890,5,Daily,HDN2-Western-Trunk-2026
+12903,Golden Temple Mail (Return),MailExpress,5,MMCT_to_NDLS,MTJ,Mathura Junction,141.0,1057,1059,6,Daily,HDN2-Western-Trunk-2026
+12903,Golden Temple Mail (Return),MailExpress,5,MMCT_to_NDLS,NDLS,New Delhi,0.0,1130,1132,7,Daily,HDN2-Western-Trunk-2026
+12472,Swaraj Superfast Express,Superfast,5,NDLS_to_MMCT,NDLS,New Delhi,0.0,420,422,1,Daily,HDN2-Western-Trunk-2026
+12472,Swaraj Superfast Express,Superfast,5,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,493,495,2,Daily,HDN2-Western-Trunk-2026
+12472,Swaraj Superfast Express,Superfast,5,NDLS_to_MMCT,KOTA,Kota Junction,465.0,662,664,3,Daily,HDN2-Western-Trunk-2026
+12472,Swaraj Superfast Express,Superfast,5,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,800,802,4,Daily,HDN2-Western-Trunk-2026
+12472,Swaraj Superfast Express,Superfast,5,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,941,943,5,Daily,HDN2-Western-Trunk-2026
+12472,Swaraj Superfast Express,Superfast,5,NDLS_to_MMCT,ST,Surat,1131.0,1008,1010,6,Daily,HDN2-Western-Trunk-2026
+12472,Swaraj Superfast Express,Superfast,5,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1140,1142,7,Daily,HDN2-Western-Trunk-2026
+22210,Mumbai Central Duronto Express,Duronto,8,NDLS_to_MMCT,NDLS,New Delhi,0.0,430,432,1,Daily,HDN2-Western-Trunk-2026
+22210,Mumbai Central Duronto Express,Duronto,8,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,503,505,2,Daily,HDN2-Western-Trunk-2026
+22210,Mumbai Central Duronto Express,Duronto,8,NDLS_to_MMCT,KOTA,Kota Junction,465.0,672,674,3,Daily,HDN2-Western-Trunk-2026
+22210,Mumbai Central Duronto Express,Duronto,8,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,810,812,4,Daily,HDN2-Western-Trunk-2026
+22210,Mumbai Central Duronto Express,Duronto,8,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,951,953,5,Daily,HDN2-Western-Trunk-2026
+22210,Mumbai Central Duronto Express,Duronto,8,NDLS_to_MMCT,ST,Surat,1131.0,1018,1020,6,Daily,HDN2-Western-Trunk-2026
+22210,Mumbai Central Duronto Express,Duronto,8,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1150,1152,7,Daily,HDN2-Western-Trunk-2026
+50101,WDFC Container Goods Freight 1,Freight,1,NDLS_to_MMCT,NDLS,New Delhi,0.0,340,342,1,Daily,HDN2-Western-Trunk-2026
+50101,WDFC Container Goods Freight 1,Freight,1,NDLS_to_MMCT,MTJ,Mathura Junction,141.0,413,415,2,Daily,HDN2-Western-Trunk-2026
+50101,WDFC Container Goods Freight 1,Freight,1,NDLS_to_MMCT,KOTA,Kota Junction,465.0,582,584,3,Daily,HDN2-Western-Trunk-2026
+50101,WDFC Container Goods Freight 1,Freight,1,NDLS_to_MMCT,RTM,Ratlam Junction,731.0,720,722,4,Daily,HDN2-Western-Trunk-2026
+50101,WDFC Container Goods Freight 1,Freight,1,NDLS_to_MMCT,BRC,Vadodara Junction,1002.0,861,863,5,Daily,HDN2-Western-Trunk-2026
+50101,WDFC Container Goods Freight 1,Freight,1,NDLS_to_MMCT,ST,Surat,1131.0,928,930,6,Daily,HDN2-Western-Trunk-2026
+50101,WDFC Container Goods Freight 1,Freight,1,NDLS_to_MMCT,MMCT,Mumbai Central,1384.0,1060,1062,7,Daily,HDN2-Western-Trunk-2026
+50102,WDFC Container Goods Freight 2,Freight,1,MMCT_to_NDLS,MMCT,Mumbai Central,1384.0,345,347,1,Daily,HDN2-Western-Trunk-2026
+50102,WDFC Container Goods Freight 2,Freight,1,MMCT_to_NDLS,ST,Surat,1131.0,477,479,2,Daily,HDN2-Western-Trunk-2026
+50102,WDFC Container Goods Freight 2,Freight,1,MMCT_to_NDLS,BRC,Vadodara Junction,1002.0,544,546,3,Daily,HDN2-Western-Trunk-2026
+50102,WDFC Container Goods Freight 2,Freight,1,MMCT_to_NDLS,RTM,Ratlam Junction,731.0,685,687,4,Daily,HDN2-Western-Trunk-2026
+50102,WDFC Container Goods Freight 2,Freight,1,MMCT_to_NDLS,KOTA,Kota Junction,465.0,823,825,5,Daily,HDN2-Western-Trunk-2026
+50102,WDFC Container Goods Freight 2,Freight,1,MMCT_to_NDLS,MTJ,Mathura Junction,141.0,992,994,6,Daily,HDN2-Western-Trunk-2026
+50102,WDFC Container Goods Freight 2,Freight,1,MMCT_to_NDLS,NDLS,New Delhi,0.0,1065,1067,7,Daily,HDN2-Western-Trunk-2026

@@ -1,0 +1,11 @@
+[
+  {
+    "time": "05:50",
+    "timestamp_min": 350.0,
+    "sender": "SYS",
+    "recipient": "ALL_STATIONS",
+    "message": "IRECO G&SR Control Desk Initialized for Delhi-Kanpur Corridor.",
+    "category": "GENERAL",
+    "private_number": null
+  }
+]

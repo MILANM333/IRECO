@@ -1,0 +1,7 @@
+station_code,station_name,latitude,longitude,distance_from_ndls_km,osm_station_name,osm_ref,osm_operator,osm_zone,siding_ways,yard_ways,crossover_ways,total_infra_ways,passenger_lines_osm,electrified_ways,is_boundary_node,data_source
+NDLS,New Delhi,28.642,77.2195,0.0,New Delhi,NDLS,NR,,38,79,19,136,8,136,False,OSM-Overpass (overpass-turbo.eu export 2026-08-09)
+GZB,Ghaziabad,28.661,77.4219,25.6,Noida Electronic City,NECC,Delhi Metro Rail Corporation Limited,,10,49,7,66,2,8,True,OSM-Overpass (overpass-turbo.eu export 2026-08-09)
+ALJN,Aligarh Junction,27.8818,78.0803,155.6,Aligarh Junction,ALJN,NCR,,14,5,4,23,1,19,False,OSM-Overpass (overpass-turbo.eu export 2026-08-09)
+TDL,Tundla Junction,27.2134,78.582,210.6,Tundla Junction,TDL,NCR,,0,0,0,0,0,0,False,OSM-Overpass (overpass-turbo.eu export 2026-08-09)
+ETW,Etawah,26.7798,79.0107,300.6,Etawah Junction,ETW,NCR,,6,10,9,25,0,16,False,OSM-Overpass (overpass-turbo.eu export 2026-08-09)
+CNB,Kanpur Central,26.4499,80.3319,440.0,Kanpur Anwarganj,CPA,NCR,,13,70,5,88,4,37,False,OSM-Overpass (overpass-turbo.eu export 2026-08-09)
